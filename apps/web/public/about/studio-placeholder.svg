@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-label="Studio placeholder">
+  <rect width="400" height="500" fill="#161412"/>
+  <rect x="24" y="24" width="352" height="200" fill="#0f0e0c" stroke="#c4a35a" stroke-width="1"/>
+  <rect x="24" y="248" width="160" height="120" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="200" y="248" width="176" height="56" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="200" y="316" width="176" height="52" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+  <text x="40" y="140" fill="#c4a35a" font-family="monospace" font-size="14">ESSENE STUDIO</text>
+</svg>

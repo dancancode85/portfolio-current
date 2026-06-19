@@ -1,0 +1,14 @@
+{
+  "slug": "compliance-app",
+  "title": "MTD Bridge UK",
+  "date": "2026-03-01",
+  "tags": ["regulated", "HMRC", "Next.js"],
+  "excerpt": "Compliance-as-code middleware for ACCA firms — messy CSV in, HMRC-ready JSON out.",
+  "hoverSummary": "Multi-tenant ingestion hub with append-only audit ledger, integer pence, and London-only data residency.",
+  "links": [
+    { "label": "Case study", "href": "/work/compliance-app" },
+    { "label": "GitHub", "href": "https://github.com/", "external": true }
+  ],
+  "screenshot": "/work/compliance-app.svg",
+  "syncLock": true
+}

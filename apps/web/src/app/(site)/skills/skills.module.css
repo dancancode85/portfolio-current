@@ -1,0 +1,17 @@
+.header {
+  padding: 3rem 0 1rem;
+}
+
+.kicker {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.title {
+  margin: 0;
+  font-size: 2.5rem;
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "uae-curricula-evidence",
+  "title": "UAE Curricula Evidence",
+  "date": "2026-01-15",
+  "tags": ["education", "compliance", "Supabase"],
+  "excerpt": "Teacher workspace for mapping lesson evidence to UAE curriculum standards.",
+  "hoverSummary": "Tenant-scoped auth, synthetic demo data, and desert-audit design gate for school pilots.",
+  "links": [
+    { "label": "Case study", "href": "/work/uae-curricula-evidence" },
+    { "label": "Demo", "href": "https://example.com", "external": true }
+  ],
+  "screenshot": "/work/uae-curricula-evidence.svg",
+  "syncLock": true
+}

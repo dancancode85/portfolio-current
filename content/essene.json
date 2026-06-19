@@ -1,0 +1,225 @@
+{
+  "kicker": "Harness",
+  "headline": "Essene — control tower for builders without unlimited credits.",
+  "mission": "We knew how to ship code; Cursor was the new terrain. Essene is what we built while learning the tool — fast adaptation, faster delivery. Decisions live in git, not chat memory.",
+  "lore": {
+    "teaser": "Communal, essential-only practice — after the Essenes.",
+    "cta": "Why Essene?",
+    "modalId": "name-lore"
+  },
+  "metricsDisclaimer": "Illustrative counters — not billing or datacenter meters.",
+  "methodologyCta": "How we count",
+  "methodologyModalId": "methodology",
+  "metricDefaults": {
+    "estimated_ml_water": 81,
+    "estimated_tokens_saved": 136072,
+    "events": {
+      "meltdowns_prevented": 0,
+      "close": 9
+    }
+  },
+  "stacks": [
+    {
+      "metricKey": "estimated_ml_water",
+      "label": "Water not boiled",
+      "emoji": "💧"
+    },
+    {
+      "metricKey": "estimated_tokens_saved",
+      "label": "Context not re-read",
+      "emoji": "🌾"
+    },
+    {
+      "metricKey": "events.meltdowns_prevented",
+      "label": "Meltdowns prevented",
+      "emoji": "🧘"
+    },
+    {
+      "metricKey": "events.close",
+      "label": "Clean handoffs",
+      "emoji": "🔗"
+    }
+  ],
+  "features": [
+    {
+      "emoji": "🌾",
+      "title": "File-first context",
+      "caption": "WAKE_UP, loops, one sprint row — never re-derive from chat.",
+      "modalId": "file-first"
+    },
+    {
+      "emoji": "💧",
+      "title": "Context like water",
+      "caption": "Store essentials in the commons; regenerate the rest.",
+      "modalId": "context-water"
+    },
+    {
+      "emoji": "🔗",
+      "title": "HANDOFF ritual",
+      "caption": "Close compiles handoff, session log, and next prompt.",
+      "modalId": "handoff"
+    },
+    {
+      "emoji": "📏",
+      "title": "300-line gate",
+      "caption": "CI warns at 250, fails at 301 — split before sprawl.",
+      "modalId": "line-gate"
+    },
+    {
+      "emoji": "🧪",
+      "title": "Absolute TDD",
+      "caption": "Failing test first. No exceptions at the API boundary.",
+      "modalId": "tdd"
+    },
+    {
+      "emoji": "🚗",
+      "title": "Echo watches",
+      "caption": "Patterns in git commons, not chat — frequency before ACK.",
+      "modalId": "echo"
+    },
+    {
+      "emoji": "⚗️",
+      "title": "Synthesis latents",
+      "caption": "Composable truth: when A and B ship, Z becomes inevitable.",
+      "modalId": "synthesis"
+    },
+    {
+      "emoji": "🛤️",
+      "title": "Lanes",
+      "caption": "auto, kimi, or free — route when quota or focus runs low.",
+      "modalId": "lanes"
+    }
+  ],
+  "iteration": {
+    "title": "How it emerged",
+    "subtitle": "Features that were not day-one spec — they surfaced from real sessions.",
+    "cards": [
+      {
+        "title": "commit-queue",
+        "summary": "Wrap-up preview became one command that applies N bucket commits.",
+        "modalId": "iter-commit-queue"
+      },
+      {
+        "title": "docs-manifest drift",
+        "summary": "npm script table auto-synced; CI fails when docs drift from manifest.",
+        "modalId": "iter-docs-manifest"
+      },
+      {
+        "title": "portfolio:sync",
+        "summary": "This site pulls DELIVERED.md into work JSON — dogfooding the harness.",
+        "modalId": "iter-portfolio-sync"
+      },
+      {
+        "title": "Lite / carer mode",
+        "summary": "here · build · done chat triggers; human gates for secrets and portals only.",
+        "modalId": "iter-lite-mode"
+      }
+    ]
+  },
+  "modals": {
+    "name-lore": {
+      "title": "Why Essene",
+      "tagline": "Treat context like water.",
+      "loreRows": [
+        { "idea": "Communal", "meaning": "Decisions live in git and docs — shared project commons." },
+        { "idea": "Essential-only", "meaning": "One sprint row, one loop, one epic per session." },
+        { "idea": "Durable texts", "meaning": "WAKE_UP, HANDOFF, loops — not chat memory." },
+        { "idea": "Preparation", "meaning": "Read before implement; prompts are the grain store." },
+        { "idea": "Frugality", "meaning": "Same discipline as offline-first sibling projects." }
+      ],
+      "paragraphs": []
+    },
+    "methodology": {
+      "title": "How we count",
+      "paragraphs": [
+        "Zero-LLM counters track estimated context tokens saved and an illustrative millilitre water proxy — not Cursor billing or datacenter meters.",
+        "prewake credits INDEX byte deltas; close credits session handoff tokens. Meltdowns prevented increments when lite routing avoids a stuck session.",
+        "Numbers sync from essenei-template when available; otherwise representative defaults ship with the site."
+      ]
+    },
+    "file-first": {
+      "title": "File-first context",
+      "paragraphs": [
+        "ESSENE_INDEX, WAKE_UP, and the active phase loop are the source of truth. Agents read one sprint row — never re-derive scope from chat history.",
+        "Max five Read calls before implement. No @codebase sweeps. Context like water: store the essential, regenerate the rest."
+      ]
+    },
+    "context-water": {
+      "title": "Context like water",
+      "paragraphs": [
+        "Long chat threads evaporate. Committed docs persist. Essene metrics estimate how much context you did not re-read thanks to INDEX and HANDOFF discipline.",
+        "Reply cap: fifteen lines unless you say explain. Tests run once at epic end — not after every edit."
+      ]
+    },
+    "handoff": {
+      "title": "HANDOFF ritual",
+      "paragraphs": [
+        "npm run essene:close writes HANDOFF.md, a session one-liner, refreshes INDEX, and prints a wrap-up block with progress and commit template.",
+        "wrap-up alone previews without writes. here answers where am I in twelve lines — zero LLM."
+      ]
+    },
+    "line-gate": {
+      "title": "300-line gate",
+      "paragraphs": [
+        "No file in domain, api, components, hooks, or tests may exceed 300 lines. CI test:meta warns at 250 and fails at 301.",
+        "Split early into composable modules — prefer many small files over few large ones."
+      ]
+    },
+    "tdd": {
+      "title": "Absolute TDD",
+      "paragraphs": [
+        "State edge cases in the test header. Write failing tests first. Minimal implementation to pass. Refactor under the line limit.",
+        "Validate all untrusted input with Zod at API boundaries. Integer money only where ledgers apply."
+      ]
+    },
+    "echo": {
+      "title": "Echo watches",
+      "paragraphs": [
+        "essene-echo.yaml watches for phrase frequency in session commons — not chat. When a pattern hits threshold across sessions, it surfaces as a red-car alert before you ACK it into synthesis.",
+        "Frequency illusion handled in git: docs/sessions, AI_CONTEXT.md — never oral drift."
+      ]
+    },
+    "synthesis": {
+      "title": "Synthesis latents",
+      "paragraphs": [
+        "essene-synthesis.yaml tracks compositional latents: when prerequisite npm scripts and modules exist, feature Z becomes ready to ship.",
+        "Realized examples: commit-queue from wrap-up plus apply-commit-queue; docs-check from manifest diff. Latent doctor waits for preflight wiring."
+      ]
+    },
+    "lanes": {
+      "title": "Lanes",
+      "paragraphs": [
+        "When Cursor Agent quota hits 100/100 or focus runs low, pick a lane: auto (default), kimi (OpenRouter), or free (scripts only, zero LLM).",
+        "prewake prints the wake card; lanes.mjs routes overflow without burning credits."
+      ]
+    },
+    "iter-commit-queue": {
+      "title": "commit-queue emerged",
+      "paragraphs": [
+        "Problem: wrap-up showed N logical commits but applying them was manual and error-prone.",
+        "We tried bucket labels in the wrap-up block. Shipped essene:commit-queue — one npm command applies the queue. Synthesis latent marked realized."
+      ]
+    },
+    "iter-docs-manifest": {
+      "title": "docs-manifest drift",
+      "paragraphs": [
+        "Problem: ESSENE.md command table drifted from actual npm scripts after each new module.",
+        "Shipped docs-manifest.json as source of truth, essene:docs-sync to regenerate tables, essene:docs-check in CI — drift exits 1."
+      ]
+    },
+    "iter-portfolio-sync": {
+      "title": "portfolio:sync",
+      "paragraphs": [
+        "Problem: work grid lagged behind essenei-ideas DELIVERED.md; hand-authored flagship cards must not be overwritten.",
+        "Shipped portfolio:sync with syncLock on curated JSON and merge rules — this portfolio dogfoods the same repo-first discipline."
+      ]
+    },
+    "iter-lite-mode": {
+      "title": "Lite / carer mode",
+      "paragraphs": [
+        "Problem: full Essene menu is too heavy when attention is scarce — carer context, demo sprints, portal gates.",
+        "Shipped chat triggers: here, build, done, ship. Agent prompt plus S/P human gates only. BUILD never blocks on stakeholder sign-off."
+      ]
+    }
+  }
+}

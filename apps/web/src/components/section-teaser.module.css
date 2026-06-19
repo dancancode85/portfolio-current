@@ -1,0 +1,36 @@
+.teaser {
+  padding: 2rem 0;
+  border-top: 1px solid var(--border);
+  max-width: var(--prose-max);
+}
+
+.kicker {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+}
+
+.excerpt {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.cta {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.cta:hover {
+  text-decoration: underline;
+}

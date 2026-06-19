@@ -1,0 +1,22 @@
+.main,
+.wide {
+  max-width: var(--grid-max);
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+.main {
+  max-width: min(var(--grid-max), 100%);
+}
+
+.wide {
+  max-width: var(--grid-max);
+}
+
+@media (min-width: 768px) {
+  .main,
+  .wide {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}

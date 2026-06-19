@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Essenei Control Tower preview">
+  <rect width="800" height="450" fill="#161412"/>
+  <text x="60" y="80" fill="#c4a35a" font-family="monospace" font-size="18">Essenei Control Tower</text>
+  <rect x="60" y="120" width="200" height="280" fill="#0f0e0c" stroke="#c4a35a"/>
+  <rect x="280" y="120" width="460" height="120" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="280" y="260" width="460" height="140" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+  <text x="80" y="160" fill="#9a9488" font-family="monospace" font-size="12">LOOP</text>
+  <text x="80" y="190" fill="#ece8e0" font-family="monospace" font-size="12">HANDOFF</text>
+  <text x="80" y="220" fill="#ece8e0" font-family="monospace" font-size="12">300-line gate</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Input Co-op JA preview">
+  <rect width="800" height="450" fill="#161412"/>
+  <text x="60" y="90" fill="#c4a35a" font-family="monospace" font-size="18">Input Co-op JA · mesh node</text>
+  <circle cx="120" cy="220" r="48" fill="none" stroke="#2d5a4a" stroke-width="2"/>
+  <circle cx="320" cy="180" r="48" fill="none" stroke="#2d5a4a" stroke-width="2"/>
+  <circle cx="520" cy="260" r="48" fill="none" stroke="#2d5a4a" stroke-width="2"/>
+  <line x1="168" y1="210" x2="272" y2="190" stroke="rgba(255,255,255,0.2)"/>
+  <line x1="368" y1="190" x2="472" y2="250" stroke="rgba(255,255,255,0.2)"/>
+</svg>

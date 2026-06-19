@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="MTD Bridge UK preview">
+  <rect width="800" height="450" fill="#161412"/>
+  <rect x="40" y="40" width="720" height="60" fill="#0f0e0c" stroke="#c4a35a" stroke-width="1"/>
+  <text x="60" y="78" fill="#c4a35a" font-family="monospace" font-size="18">MTD Bridge UK</text>
+  <rect x="40" y="120" width="340" height="280" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="400" y="120" width="360" height="130" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="400" y="270" width="360" height="130" fill="#0f0e0c" stroke="rgba(255,255,255,0.08)"/>
+</svg>

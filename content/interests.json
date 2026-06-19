@@ -1,0 +1,38 @@
+{
+  "forumHud": {
+    "label": "FORUM HUD",
+    "stats": [
+      { "key": "posts", "value": "2,847" },
+      { "key": "threads", "value": "412" },
+      { "key": "karma", "value": "∞" },
+      { "key": "status", "value": "lurking" }
+    ]
+  },
+  "decoyGrid": [
+    ["?", "?", "?", "?", "?"],
+    ["?", "?", "?", "?", "?"],
+    ["?", "?", "★", "?", "?"],
+    ["?", "?", "?", "?", "?"],
+    ["?", "?", "?", "?", "?"]
+  ],
+  "interests": [
+    { "name": "Solarpunk mesh nodes", "barPercent": 78 },
+    { "name": "Vintage forum culture", "barPercent": 92 },
+    { "name": "Regulatory middleware", "barPercent": 65 },
+    { "name": "Literary typography", "barPercent": 88 },
+    { "name": "Raspberry Pi sovereignty", "barPercent": 71 },
+    { "name": "Pretending to understand jazz", "barPercent": 12 },
+    { "name": "Collecting unfinished side projects", "barPercent": 97 }
+  ],
+  "currentQuests": [
+    "Ship essene.studio P0+P1",
+    "MTD Bridge UK deploy gate",
+    "UAE curricula pilot demo",
+    "Write the essay on digital links"
+  ],
+  "roadTo100Apps": {
+    "percent": 4,
+    "label": "ROAD TO 100 APPS",
+    "note": "4 shipped · 96 in the parking lot"
+  }
+}

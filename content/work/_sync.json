@@ -1,0 +1,12 @@
+{
+  "slugMap": {
+    "mcp-okf-lint": "mcp-okf-lint"
+  },
+  "defaultTags": {
+    "essenei-template": ["product", "MCP", "agentic"],
+    "compliance-app": ["regulated", "HMRC", "Next.js"],
+    "uae-curricula-evidence": ["education", "compliance", "Supabase"],
+    "input-coop-ja": ["offline-first", "mesh", "Pi"],
+    "mcp-okf-lint": ["product", "MCP", "CI"]
+  }
+}

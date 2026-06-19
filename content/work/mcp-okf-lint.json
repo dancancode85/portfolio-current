@@ -1,0 +1,18 @@
+{
+  "slug": "mcp-okf-lint",
+  "title": "[product] OKF bundle linter (MCP Guard M1–M5)",
+  "date": "2026-06-17",
+  "tags": [
+    "product",
+    "MCP",
+    "agentic"
+  ],
+  "excerpt": "Agent knowledge folders (OKF) ship without CI guardrails — reserved files, schema drift, and bundle shape errors slip into repos.",
+  "hoverSummary": "`essenei-template/packages/mcp-okf-lint` — rule engine, stdio `lint_okf_bundle`, `okf-lint` CLI `docs/MCP_GUARD_BUNDLE.md` · `docs/loops/okf-spec-lint-loop.md` **DONE**",
+  "links": [
+    {
+      "label": "Case study",
+      "href": "/work/mcp-okf-lint"
+    }
+  ]
+}

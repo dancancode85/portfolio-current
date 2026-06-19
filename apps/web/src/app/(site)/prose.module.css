@@ -1,0 +1,36 @@
+.prose {
+  padding: 3rem 0 2rem;
+  max-width: var(--prose-max);
+}
+
+.kicker {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.prose h1 {
+  margin: 0 0 1.5rem;
+  font-size: 2.5rem;
+}
+
+.prose h2 {
+  margin: 2rem 0 1rem;
+  font-size: 1.375rem;
+}
+
+.prose p {
+  margin: 0 0 1rem;
+}
+
+.prose ul {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.prose li {
+  margin-bottom: 0.35rem;
+}

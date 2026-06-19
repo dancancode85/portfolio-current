@@ -1,0 +1,36 @@
+{
+  "quote": "When there isn't a system, I build one.",
+  "workKicker": "Most recent work",
+  "essene": {
+    "title": "Essene",
+    "subtitle": "One loop. One sprint. Decisions in git — not chat memory.",
+    "cta": "Explore the system",
+    "href": "/essene"
+  },
+  "writing": {
+    "kicker": "Writing",
+    "title": "Context like water",
+    "cta": "Read essay",
+    "href": "/writing",
+    "icon": "book"
+  },
+  "ranting": {
+    "kicker": "Ranting",
+    "title": "Digital link is a reconcile problem",
+    "cta": "Read rant",
+    "href": "/ranting",
+    "icon": "megaphone"
+  },
+  "about": {
+    "kicker": "About",
+    "body": "Full-stack builder. DOS kid turned systems engineer. Essene Studio documents the discipline and ships the apps."
+  },
+  "footer": {
+    "left": "synced from git · built with Essene",
+    "links": [
+      { "label": "GitHub", "href": "https://github.com/", "external": true },
+      { "label": "Contact", "href": "mailto:hello@essene.studio" },
+      { "label": "Built with Skills™", "href": "/skills" }
+    ]
+  }
+}

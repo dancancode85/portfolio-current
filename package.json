@@ -1,0 +1,19 @@
+{
+  "name": "@essene-studio/root",
+  "description": "essene.studio — Dan's editorial portfolio",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @essene-studio/web",
+    "build": "npm run build -w @essene-studio/web",
+    "test": "npm run test -w @essene-studio/web && node --test tests/meta/*.test.mjs",
+    "test:meta": "node --test tests/meta/*.test.mjs",
+    "portfolio:sync": "node scripts/portfolio-sync.mjs",
+    "essene:metrics-sync": "node scripts/essene-metrics-sync.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

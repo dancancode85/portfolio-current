@@ -1,0 +1,13 @@
+{
+  "slug": "input-coop-ja",
+  "title": "Input Co-op JA",
+  "date": "2025-11-20",
+  "tags": ["offline-first", "mesh", "Pi"],
+  "excerpt": "Sovereign school node — recycling ledger and microfinance on a Raspberry Pi mesh.",
+  "hoverSummary": "Zero internet at runtime. GPIO-validated sensors. Integer tokens in better-sqlite3 transactions.",
+  "links": [
+    { "label": "Case study", "href": "/work/input-coop-ja" }
+  ],
+  "screenshot": "/work/input-coop-ja.svg",
+  "syncLock": true
+}

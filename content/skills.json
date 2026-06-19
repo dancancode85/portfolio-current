@@ -1,0 +1,70 @@
+{
+  "sections": [
+    {
+      "id": "full-stack",
+      "title": "Full stack",
+      "items": [
+        "TypeScript / Node.js",
+        "Next.js App Router",
+        "Postgres + SQLite",
+        "REST + server actions",
+        "Monorepo workspaces"
+      ]
+    },
+    {
+      "id": "testing",
+      "title": "Testing",
+      "items": [
+        "Vitest + Jest",
+        "React Testing Library",
+        "Supertest API suites",
+        "Ephemeral DB per suite",
+        "Meta line-limit gates"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": "Automation",
+      "items": [
+        "Make.com scenarios",
+        "Zapier multi-step zaps",
+        "IFTTT webhook bridges",
+        "Form → CRM pipelines",
+        "Zero-LLM doc scripts"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "items": [
+        "Prompt specs + compile",
+        "Agent harness (Essene)",
+        "Repo-first context",
+        "Regulated-app guardrails",
+        "DPIA-aware LLM scope"
+      ]
+    },
+    {
+      "id": "best-practices",
+      "title": "Best practices",
+      "items": [
+        "TDD — failing test first",
+        "a11y — semantic HTML",
+        "SEO — metadata + sitemap",
+        "GEO — London data residency",
+        "Defensive Zod at boundaries"
+      ]
+    },
+    {
+      "id": "marketing",
+      "title": "Marketing",
+      "items": [
+        "Editorial landing pages",
+        "GTM lead capture",
+        "Docs-as-product",
+        "Accountant demo sites",
+        "Corridor-specific copy"
+      ]
+    }
+  ]
+}

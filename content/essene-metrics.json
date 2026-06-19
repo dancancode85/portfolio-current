@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "constants_version": 1,
+  "estimated_tokens_saved": 136072,
+  "estimated_ml_water": 81,
+  "events": {
+    "prewake": 1,
+    "close": 9,
+    "index_rebuilds": 1,
+    "meltdowns_prevented": 0,
+    "close_with_dirty_tree": 5,
+    "latent_ready_detected": 0,
+    "latent_realized": 0,
+    "red_car_alerts": 0,
+    "red_car_acked": 0
+  },
+  "last_updated": "2026-06-18T00:07:58.240Z"
+}

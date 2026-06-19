@@ -1,0 +1,14 @@
+{
+  "slug": "essenei-template",
+  "title": "Essenei Control Tower",
+  "date": "2025-09-01",
+  "tags": ["agentic", "harness", "TDD"],
+  "excerpt": "Agent orchestration scaffold — loops, handoffs, and 300-line discipline for regulated builds.",
+  "hoverSummary": "Repo-first context, essene rituals, and meta tests that fail at 301 lines.",
+  "links": [
+    { "label": "Case study", "href": "/work/essenei-template" },
+    { "label": "Essene", "href": "/essene" }
+  ],
+  "screenshot": "/work/essenei-template.svg",
+  "syncLock": true
+}
