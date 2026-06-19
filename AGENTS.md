@@ -7,6 +7,7 @@
 - [`docs/design/DESIGN.md`](docs/design/DESIGN.md)
 - [`docs/design/DESIGN.skills.md`](docs/design/DESIGN.skills.md)
 - [`docs/loops/portfolio-loop.md`](docs/loops/portfolio-loop.md)
+- [Essene TLDR](https://github.com/dancancode85/essenei-template/blob/main/docs/ESSENE_TLDR.md) · [AI tool evaluation](https://github.com/dancancode85/essenei-template/blob/main/docs/AI_TOOLING.md) · [Portfolio overview](https://github.com/dancancode85/essenei-template/blob/main/docs/PORTFOLIO.md)
 
 ## Hard rules
 
